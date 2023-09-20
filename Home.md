@@ -1,6 +1,4 @@
-# Twitter (Clone)
-Personal project, Twitter clone that is based on a microservices architecture
-
+Personal project, Twitter (Clone) that is based on a microservices architecture
 
 # Considerations
 There are several considerations to ensure that the system in a microservices architecture is robust, scalable, and maintainable.
