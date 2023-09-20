@@ -2,7 +2,7 @@
 Personal project, Twitter clone that is based on a microservices architecture
 
 
-## Considerations
+# Considerations
 There are several considerations to ensure that the system in a microservices architecture is robust, scalable, and maintainable.
 
 - [Design and Decoupling](docs/considerations/design-and-decoupling.md)
@@ -18,7 +18,7 @@ There are several considerations to ensure that the system in a microservices ar
 - [Reliability and Resilience](docs/considerations/resilience.md)
 
 
-### System Design
+# System Design
 High level design and architecture of the system.
 
 - [Requirements](docs/system_design/requirement.md)
@@ -31,7 +31,7 @@ High level design and architecture of the system.
 - [Detailed design](docs/system_design/detailed-design.md)
 
 
-### Build CI/CD pipeline
+# Build CI/CD pipeline
 Build CI/CD pipeline on AWS, using Ansible, Jenkins, GitHub, Docker, Kubernetes and SonarQube.
 This includes required software, environment variable settings, database configurations, etc.
 
@@ -55,17 +55,17 @@ This includes required software, environment variable settings, database configu
 - [Documentation](docs/cicd/documentation.md)
 
 
-### Development Plan
+# Development Plan
 Develop the services including database schemas, API endpoints, and class diagrams according to the plan.
 
 
-#### Phase 1
+## Phase 1
 - [Gateway Service](docs/gateway-service.md)
 - [Service Discovery](docs/service-discovery.md)
 - [User Service](docs/user-service.md)
 
 
-#### Phase 2
+## Phase 2
 - [Tweet Service](docs/tweet-service.md)
 - [Media Service](docs/media-service.md)
 - [Timeline Service](docs/timeline-service.md)
@@ -76,11 +76,11 @@ Develop the services including database schemas, API endpoints, and class diagra
 - [Analytics Service](docs/analytic-service.md)
 
 
-### [Test Plan](docs/test-plan.md)
+# [Test Plan](docs/test-plan.md)
 Specifies the testing strategy and individual test cases.
 
 
-### Contribution Guidelines
+# Contribution Guidelines
 - [Getting Started](docs/contribution/getting-started.md)
 - [Java Code Style Guide](docs/contribution/java-code-style-guide.md).
 - [Logging Style](docs/contribution/logging-style.md)
@@ -91,11 +91,11 @@ Specifies the testing strategy and individual test cases.
 - [Testing](docs/contribution/testing.md)
 
 
-### References
+# References
 - [System Design Interview - An Insider’s Guide](https://www.amazon.ca/System-Design-Interview-insiders-Second/dp/B08CMF2CQF)
 - [Karan Pratap Singh - System Design (2022)](https://www.karanpratapsingh.com/courses/system-design/twitter)
 
 
-### History
+# History
 - [2023-09-19, Jenkins CI/CD Pipeline - SonarQube, Docker, Github Webhooks on AWS](docs/history/2023-09-19.md)
 
