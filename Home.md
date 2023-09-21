@@ -35,7 +35,7 @@ High level design and architecture of the system.
 Build CI/CD pipeline on AWS, using Ansible, Jenkins, GitHub, Docker, Kubernetes and SonarQube.
 This includes required software, environment variable settings, database configurations, etc.
 
-- [Basic Preparations](basic-prparations.md)
+- [Basic Preparations](basic-preparations.md)
 - [AWS Configuration](aws.md)
 - [Git Repository](git-repository.md)
 - [Install Jenkins](jenkins.md)
