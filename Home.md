@@ -5,54 +5,54 @@ Personal project, Twitter clone that is based on a microservices architecture
 # Considerations
 There are several considerations to ensure that the system in a microservices architecture is robust, scalable, and maintainable.
 
-- [Design and Decoupling](design-and-decoupling.md)
-- [Data Management](data-management.md)
-- [Communication](communications.md)
-- [Scalability and Performance](scalability.md)
-- [Deployment and Orchestration](deployment.md)
-- [Logging](logging.md)
-- [Monitoring](monitoring.md)
-- [Security](security.md)
-- [Documentation and Governance](documentation.md)
-- [Identify and resolve bottlenecks](bottlenecks.md)
-- [Reliability and Resilience](resilience.md)
+- [Design and Decoupling](design-and-decoupling)
+- [Data Management](data-management)
+- [Communication](communications)
+- [Scalability and Performance](scalability)
+- [Deployment and Orchestration](deployment)
+- [Logging](logging)
+- [Monitoring](monitoring)
+- [Security](security)
+- [Documentation and Governance](documentation)
+- [Identify and resolve bottlenecks](bottlenecks)
+- [Reliability and Resilience](resilience)
 
 
 # System Design
 High level design and architecture of the system.
 
-- [Requirements](requirement.md)
-- [Back of the envelope estimation](back-of-the-envelope-estimation.md)
-- [Technical stack](technical-stack.md)
-- [High-level design](high-level-design.md)
-- [Data model design](data-model.md)
-- [External communication, API design](api-design.md)
-- [Inter-service communication](inter-comm.md)
-- [Detailed design](detailed-design.md)
+- [Requirements](requirement)
+- [Back of the envelope estimation](back-of-the-envelope-estimation)
+- [Technical stack](technical-stack)
+- [High-level design](high-level-design)
+- [Data model design](data-model)
+- [External communication, API design](api-design)
+- [Inter-service communication](inter-comm)
+- [Detailed design](detailed-design)
 
 
 # Build CI/CD pipeline
 Build CI/CD pipeline on AWS, using Ansible, Jenkins, GitHub, Docker, Kubernetes and SonarQube.
 This includes required software, environment variable settings, database configurations, etc.
 
-- [Basic Preparations](basic-preparations.md)
-- [AWS Configuration](aws.md)
-- [Git Repository](git-repository.md)
-- [Install Jenkins](jenkins.md)
-- [Install Ansible](ansible.md)
-- [Jenkins & Git Integration](jenkins-git-integration.md)
-- [Configure Jenkins Pipeline](config-jenkins-pipeline.md)
-- [Write a Dockerfile](write-dockerfile.md)
-- [Trigger Build](trigger-build.md)
-- [Run Tests](run-tests.md)
-- [Docker Build](docker-build.md)
-- [Push to Docker Registry](push-docker-registry.md)
-- [Write Ansible Playbook](write-ansible-playbook.md)
-- [Run Ansible Playbook](run-ansible-playbook.md)
-- [Create Kubernetes YAML Files](kubernetes-yaml-files.md)
-- [Kubernetes Deployment](kubernetes-deployment.md)
-- [Monitoring and Logging](monitoring-logging.md)
-- [Documentation](documentation.md)
+- [Basic Preparations](basic-preparations)
+- [AWS Configuration](aws)
+- [Git Repository](git-repository)
+- [Install Jenkins](jenkins)
+- [Install Ansible](ansible)
+- [Jenkins & Git Integration](jenkins-git-integration)
+- [Configure Jenkins Pipeline](config-jenkins-pipeline)
+- [Write a Dockerfile](write-dockerfile)
+- [Trigger Build](trigger-build)
+- [Run Tests](run-tests)
+- [Docker Build](docker-build)
+- [Push to Docker Registry](push-docker-registry)
+- [Write Ansible Playbook](write-ansible-playbook)
+- [Run Ansible Playbook](run-ansible-playbook)
+- [Create Kubernetes YAML Files](kubernetes-yaml-files)
+- [Kubernetes Deployment](kubernetes-deployment)
+- [Monitoring and Logging](monitoring-logging)
+- [Documentation](documentation)
 
 
 # Development Plan
@@ -60,35 +60,35 @@ Develop the services including database schemas, API endpoints, and class diagra
 
 
 ## Phase 1
-- [Gateway Service](gateway-service.md)
-- [Service Discovery](service-discovery.md)
-- [User Service](user-service.md)
+- [Gateway Service](gateway-service)
+- [Service Discovery](service-discovery)
+- [User Service](user-service)
 
 
 ## Phase 2
-- [Tweet Service](tweet-service.md)
-- [Media Service](media-service.md)
-- [Timeline Service](timeline-service.md)
-- [Notification Service](notification-service.md)
-- [Search Service](search-service.md)
-- [Message Service](message-service.md)
-- [Ranking Service](ranking-service.md)
-- [Analytics Service](analytic-service.md)
+- [Tweet Service](tweet-service)
+- [Media Service](media-service)
+- [Timeline Service](timeline-service)
+- [Notification Service](notification-service)
+- [Search Service](search-service)
+- [Message Service](message-service)
+- [Ranking Service](ranking-service)
+- [Analytics Service](analytic-service)
 
 
-# [Test Plan](test-plan.md)
+# [Test Plan](test-plan)
 Specifies the testing strategy and individual test cases.
 
 
 # Contribution Guidelines
-- [Getting Started](getting-started.md)
-- [Java Code Style Guide](java-code-style-guide.md).
-- [Logging Style](logging-style.md)
-- [Submitting Changes](submitting-changes.md)
-- [Branching Strategy](branching-strategy.md)
-- [Code Reviews](code-reviews.md)
-- [Issue Tracking](issue-tracking.md)
-- [Testing](testing.md)
+- [Getting Started](getting-started)
+- [Java Code Style Guide](java-code-style-guide).
+- [Logging Style](logging-style)
+- [Submitting Changes](submitting-changes)
+- [Branching Strategy](branching-strategy)
+- [Code Reviews](code-reviews)
+- [Issue Tracking](issue-tracking)
+- [Testing](testing)
 
 
 # References
@@ -97,4 +97,4 @@ Specifies the testing strategy and individual test cases.
 
 
 # History
-- [2023-09-19, Jenkins CI/CD Pipeline - SonarQube, Docker, Github Webhooks on AWS](2023-09-19.md)
+- [2023-09-19, Jenkins CI/CD Pipeline - SonarQube, Docker, Github Webhooks on AWS](2023-09-19)
