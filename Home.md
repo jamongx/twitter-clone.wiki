@@ -61,6 +61,8 @@ This includes required software, environment variable settings, database configu
 ## Phase 1
 - [Gateway Service](gateway-service)
 - [Service Discovery](service-discovery)
+- [Logging Service](logging-service)
+- [Config Service](config-service)
 - [User Service](user-service)
 
 
