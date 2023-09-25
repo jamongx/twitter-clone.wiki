@@ -24,9 +24,9 @@ High level design and architecture of the system.
 - [Back of the envelope estimation](back-of-the-envelope-estimation)
 - [Technical stack](technical-stack)
 - [High-level design](high-level-design)
-- [Data model design](data-model)
+- [Data model design](data-model-design)
 - [External communication, API design](api-design)
-- [Inter-service communication](inter-comm)
+- [Inter-service communication](inter-service-commmunication)
 - [Detailed design](detailed-design)
 
 
@@ -35,10 +35,10 @@ Build CI/CD pipeline on AWS, using Ansible, Jenkins, GitHub, Docker, Kubernetes 
 This includes required software, environment variable settings, database configurations, etc.
 
 - [Basic Preparations](basic-preparations)
-- [AWS Configuration](aws)
+- [AWS Configuration](aws-configuration)
 - [Git Repository](git-repository)
-- [Install Jenkins](jenkins)
-- [Install Ansible](ansible)
+- [Install Jenkins](install-jenkins)
+- [Install Ansible](install-ansible)
 - [Jenkins & Git Integration](jenkins-git-integration)
 - [Configure Jenkins Pipeline](config-jenkins-pipeline)
 - [Write a Dockerfile](write-dockerfile)
