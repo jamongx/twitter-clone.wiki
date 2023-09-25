@@ -6,3 +6,7 @@
 
 # Docker Hub
 - https://hub.docker.com/
+
+# Tools
+- git: https://git-scm.com/
+- ssh client: https://mobaxterm.mobatek.net/
