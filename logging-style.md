@@ -44,7 +44,3 @@ Request URI
     "userId": "4538"
 }
 ```
-
-# References
-
-- https://signoz.io/blog/microservices-logging/
