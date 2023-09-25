@@ -13,7 +13,7 @@ There are several considerations to ensure that the system in a microservices ar
 - [Logging and Monitoring](logging-and-monitoring)
 - [Security](security)
 - [Documentation and Governance](documentation-and-governance)
-- [Identify and resolve bottlenecks](bottlenecks)
+- [Identify and resolve bottlenecks](identify-and-resolve-bottlenecks)
 - [Reliability and Resilience](reliability-and-resilience)
 
 
