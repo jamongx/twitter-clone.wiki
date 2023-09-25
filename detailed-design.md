@@ -21,7 +21,7 @@ For more details, refer to [Data Partitioning]() and [Consistent Hashing]().
 For mutual friends, we can build a social graph for every user.
 - Each node in the graph will represent a user and a directional edge will represent followers and followees.
 - After that, we can traverse the followers of a user to find and suggest a mutual friend.
-- This would require a [[Graph Database|graph database]] such as [Neo4j]() and [[ArangoDB]().
+- This would require a [[Graph Database|graph database]] such as [Neo4j]() and [ArangoDB]().
 
 This is a pretty simple algorithm, to improve our suggestion accuracy, we will need to incorporate a recommendation model which uses machine learning as part of our algorithm.
 
