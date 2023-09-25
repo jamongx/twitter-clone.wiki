@@ -1,7 +1,13 @@
 # Reliability and Resilience
-- Circuit Breakers: Use circuit breakers to handle failed requests gracefully.
-- Retry Logic: Implement retry mechanisms to handle temporary network failures.
-- Rate Limiting: Protect your services from being overwhelmed by too many requests.
+
+## Circuit Breakers
+- Use circuit breakers to handle failed requests gracefully.
+
+## Retry Logic
+- Implement retry mechanisms to handle temporary network failures.
+
+## Rate Limiting
+- Protect your services from being overwhelmed by too many requests.
 
 # Resilient
 - Running multiple instances of each of our services.
