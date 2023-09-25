@@ -55,7 +55,7 @@ This includes required software, environment variable settings, database configu
 
 
 # Development Plan
-Develop the services including database schemas, API endpoints, and class diagrams according to the plan.
+- Develop the services including database schemas, API endpoints, and class diagrams according to the plan.
 
 
 ## Phase 1
@@ -76,7 +76,7 @@ Develop the services including database schemas, API endpoints, and class diagra
 
 
 # Test Plan
-[Specifies the testing strategy and individual test cases](test-plan)
+- [Specifies the testing strategy and individual test cases](test-plan)
 
 
 # Contribution Guidelines
