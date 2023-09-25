@@ -76,7 +76,7 @@ Develop the services including database schemas, API endpoints, and class diagra
 
 
 # Test Plan
-Specifies the testing strategy and individual test cases(test-plan)
+[Specifies the testing strategy and individual test cases](test-plan)
 
 
 # Contribution Guidelines
