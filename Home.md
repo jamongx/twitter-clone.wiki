@@ -75,13 +75,12 @@ Develop the services including database schemas, API endpoints, and class diagra
 - [Analytics Service](analytic-service)
 
 
-# [Test Plan](test-plan)
-Specifies the testing strategy and individual test cases.
+# Test Plan
+Specifies the testing strategy and individual test cases(test-plan)
 
 
 # Contribution Guidelines
-- [Getting Started](getting-started)
-- [Java Code Style Guide](java-code-style-guide).
+- [Java Code Style Guide](java-code-style-guide)
 - [Logging Style](logging-style)
 - [Submitting Changes](submitting-changes)
 - [Branching Strategy](branching-strategy)
