@@ -25,7 +25,7 @@ High level design and architecture of the system.
 - [Technical stack](technical-stack)
 - [High-level design](high-level-design)
 - [Data model design](data-model-design)
-- [External communication, API design](api-design)
+- [API design (External communication)](api-design)
 - [Inter-service communication](inter-service-commmunication)
 - [Detailed design](detailed-design)
 
