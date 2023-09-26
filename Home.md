@@ -19,7 +19,7 @@ There are several considerations to ensure that the system in a microservices ar
 # Development Guidelines
 - [Tools and Environment](tools-and-environment)
 - [Development Process](development-process)
-- [Security](security)
+- [Coding principles for security](coding-principles-for-security)
 - [Coding Style](coding-style)
 - [Logging Style](logging-style)
 - [Testing Methodologies](testing-methodologies)
