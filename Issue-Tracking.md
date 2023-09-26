@@ -1,0 +1,1 @@
+I use OpenProject or Jira as platforms for issue tracking in conjunction with the Scrum development methodology.
