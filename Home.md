@@ -17,6 +17,14 @@ There are several considerations to ensure that the system in a microservices ar
 - [Identify and resolve bottlenecks](identify-and-resolve-bottlenecks)
 
 
+# Contribution Guidelines
+- [Java Code Style Guide](java-code-style-guide)
+- [Logging Style](logging-style)
+- [Submitting Changes](submitting-changes)
+- [Branching Strategy](branching-strategy)
+- [Code Reviews](code-reviews)
+- [Issue Tracking](issue-tracking)
+- [Testing](testing)
 
 
 # System Design
@@ -76,16 +84,6 @@ This includes required software, environment variable settings, database configu
 
 # Test Plan
 - [Specifies the testing strategy and individual test cases](test-plan)
-
-
-# Contribution Guidelines
-- [Java Code Style Guide](java-code-style-guide)
-- [Logging Style](logging-style)
-- [Submitting Changes](submitting-changes)
-- [Branching Strategy](branching-strategy)
-- [Code Reviews](code-reviews)
-- [Issue Tracking](issue-tracking)
-- [Testing](testing)
 
 
 # References
