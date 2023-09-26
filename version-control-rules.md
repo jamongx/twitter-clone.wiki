@@ -9,7 +9,6 @@
 - Feature branches: feature/your-feature-name
 - Bugfix branches: fix/your-fix-name
 ```
-- The role and purpose of each branch.
 
 
 # Tagging Strategy:
