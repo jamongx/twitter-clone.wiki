@@ -1,3 +1,5 @@
+Document all the steps, so that they can be replicated or understood by other team members in the future.
+
 # API Documentation
 - Keep up-to-date documentation to explain how services interact.
 
