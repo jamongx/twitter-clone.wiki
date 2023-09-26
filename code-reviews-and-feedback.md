@@ -1,3 +1,4 @@
+- Code reviews are performed by maintainers and contributors with write access to the repository
 - Code review processes and checklists
 - Methods for giving and receiving feedback
 - Standards for code improvements and refactoring
