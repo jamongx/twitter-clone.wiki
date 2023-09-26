@@ -1,10 +1,11 @@
 # Branching Strategy:
-- The types of branches to be used.
-- The role and purpose of each branch.
-- I use a feature branching model.
+## I use a feature branching model.
 - The main branch contains the latest stable version of the project.
 - Feature branches: feature/your-feature-name
 - Bugfix branches: fix/your-fix-name
+```
+- The role and purpose of each branch.
+
 
 # Tagging Strategy:
 - Procedures for creating and managing tags.
