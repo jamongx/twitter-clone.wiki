@@ -3,6 +3,9 @@
 - It should specify the input/output format, error codes, etc., for each endpoint.
 
 
+# Versioning
+- Use API versioning to handle changes without affecting existing clients.
+
 # RESTful API (HTTP/HTTPS Calls)
 
 - Synchronous
