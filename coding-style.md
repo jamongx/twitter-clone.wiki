@@ -1,0 +1,4 @@
+- Naming conventions for variables, functions, and classes
+- Methods for writing comments
+- Rules for indentation and whitespace usage
+- Code structure and organization
