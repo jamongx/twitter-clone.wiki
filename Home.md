@@ -12,7 +12,6 @@ There are several considerations to ensure that the system in a microservices ar
 - [Deployment and Orchestration](deployment-and-orchestration)
 - [Logging and Monitoring](logging-and-monitoring)
 - [Security](security)
-- [Documentation and Governance](documentation-and-governance)
 - [Reliability and Resilience](reliability-and-resilience)
 - [Identify and resolve bottlenecks](identify-and-resolve-bottlenecks)
 
