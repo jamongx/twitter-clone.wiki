@@ -62,8 +62,8 @@ This includes required software, environment variable settings, database configu
 - [Kubernetes Deployment](kubernetes-deployment)
 - [Trigger Build](trigger-build)
 - [Docker Build](docker-build)
-
 - [Run Tests](run-tests)
+
 
 # Development Plan
 - Develop the services including database schemas, API endpoints, and class diagrams according to the plan.
