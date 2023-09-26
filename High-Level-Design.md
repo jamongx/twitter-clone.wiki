@@ -6,7 +6,9 @@ Describes the main components of the system and how they interact with each othe
 
 # Services
 - [Gateway Service](gateway-service)
-- [Service discovery](service-discovery)
+- [Service Discovery](service-discovery)
+- [Logging Service](logging-service)
+- [Config Service](config-service)
 - [User Service](user-service)
 - [Tweet Service](tweet-service)
 - [Timeline Service](timeline-service)
