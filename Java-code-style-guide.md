@@ -1,3 +1,8 @@
+- Naming conventions for variables, functions, and classes
+- Methods for writing comments
+- Rules for indentation and whitespace usage
+- Code structure and organization
+
 # Indentation and Formatting
 - 4-space indentation, no tabs.
 - Opening braces `{` should be at the end of the line.
