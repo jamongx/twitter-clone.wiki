@@ -5,7 +5,6 @@ Describes the main components of the system and how they interact with each othe
 
 
 # Services
-- [Gateway Service](gateway-serive)
 - [Gateway Service](gateway-service)
 - [Service discovery](service-discovery)
 - [User Service](user-service)
