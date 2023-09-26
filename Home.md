@@ -36,7 +36,7 @@ High level design and architecture of the system.
 - [High-level design](high-level-design)
 - [Data model design](data-model-design)
 - [API design (External communication)](api-design)
-- [Inter-service communication](inter-service-commmunication)
+- [Inter-service communication](inter-service-communication)
 - [Detailed design](detailed-design)
 
 
