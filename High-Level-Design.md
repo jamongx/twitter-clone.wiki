@@ -5,8 +5,10 @@ Describes the main components of the system and how they interact with each othe
 
 
 # Services
-- [User Service](user-service)
 - [Gateway Service](gateway-serive)
+- [Gateway Service](gateway-service)
+- [Service discovery](service-discovery)
+- [User Service](user-service)
 - [Tweet Service](tweet-service)
 - [Timeline Service](timeline-service)
 - [Notification Service](notification-service)
