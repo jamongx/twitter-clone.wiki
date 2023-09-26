@@ -21,12 +21,13 @@
 # Commit Policy:
 ## Minimum unit and frequency of commits.
 ## Commit Rule
+```
 1. Create a new branch.
 2. Make your changes.
 3. Commit your changes following our commit message format
 4. Push your changes to your fork.
 5. Open a pull request.
-
+```
 ## Format of commit messages.
 ```
 <type>(<scope>): <description>
