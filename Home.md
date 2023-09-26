@@ -27,15 +27,6 @@ There are several considerations to ensure that the system in a microservices ar
 - [Code Reviews and Feedback](code-reviews-and-feedback)
 - [Version Control Rules](version-control-rules)
 
-# Development Guidelines
-
-- [Submitting Changes](submitting-changes)
-- [Branching Strategy](branching-strategy)
-- [Code Reviews](code-reviews)
-- [Issue Tracking](issue-tracking)
-- [Testing](testing)
-
-
 # System Design
 High level design and architecture of the system.
 
