@@ -1,5 +1,9 @@
 # Branching Strategy:
-## I use a feature branching model.
+- The types of branches to be used.
+```
+- I use a feature branching model.
+```
+- The role and purpose of each branch.
 ```
 - The main branch contains the latest stable version of the project.
 - Feature branches: feature/your-feature-name
