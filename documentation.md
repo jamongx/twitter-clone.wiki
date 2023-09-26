@@ -1,0 +1,3 @@
+- Methods and requirements for code documentation
+- Contents and templates needed for project documentation
+- Rules for API documentation
