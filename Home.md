@@ -16,10 +16,20 @@ There are several considerations to ensure that the system in a microservices ar
 - [Reliability and Resilience](reliability-and-resilience)
 - [Identify and resolve bottlenecks](identify-and-resolve-bottlenecks)
 
-
-# Contribution Guidelines
-- [Java Code Style Guide](java-code-style-guide)
+# Development Guidelines
+- [Tools and Environment](tools-and-environment)
+- [Development Process](development-process)
+- [Security](security)
+- [Coding Style](coding-style)
 - [Logging Style](logging-style)
+- [Testing Methodologies](testing-methodologies)
+- [Documentation](documentation)
+- [Performance and Optimization](performance-and-optimization)
+- [Code Reviews and Feedback](code-reviews-and-feedback)
+- [Version Control Rules](version-control-rules)
+
+# Development Guidelines
+- [Java Code Style Guide](java-code-style-guide)
 - [Submitting Changes](submitting-changes)
 - [Branching Strategy](branching-strategy)
 - [Code Reviews](code-reviews)
