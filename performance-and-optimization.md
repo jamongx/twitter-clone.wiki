@@ -1,0 +1,3 @@
+- Criteria and methods for evaluating performance
+- Principles and techniques for optimization
+- Rules for resource management and memory usage
