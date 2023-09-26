@@ -54,14 +54,15 @@ This includes required software, environment variable settings, database configu
 - [Integrate Jenkins with Maven](integrate-jenkins-maven)
 - [Integrate Jenkins with SonarQube](integrate-jenkins-sonarqube)
 - [Configure Jenkins Pipeline](config-jenkins-pipeline)
+- [Write Ansible Playbook](write-ansible-playbook)
 - [Write a Dockerfile](write-dockerfile)
+- [Create Kubernetes YAML Files](kubernetes-yaml-files)
+- [Push to Docker Registry](push-docker-registry)
+- [Run Ansible Playbook](run-ansible-playbook)
+- [Kubernetes Deployment](kubernetes-deployment)
 - [Trigger Build](trigger-build)
 - [Docker Build](docker-build)
-- [Push to Docker Registry](push-docker-registry)
-- [Write Ansible Playbook](write-ansible-playbook)
-- [Run Ansible Playbook](run-ansible-playbook)
-- [Create Kubernetes YAML Files](kubernetes-yaml-files)
-- [Kubernetes Deployment](kubernetes-deployment)
+
 - [Run Tests](run-tests)
 
 # Development Plan
