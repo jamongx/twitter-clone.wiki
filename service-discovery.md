@@ -1,0 +1,1 @@
+- Utilize service discovery mechanisms to allow services to find each other dynamically.
