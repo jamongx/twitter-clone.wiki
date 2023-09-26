@@ -1,9 +1,8 @@
-# Authentication and Authorization
-- Consider how you'll secure your services. JWT (JSON Web Tokens) or OAuth are popular choices.
+# Network Isolation
+- Use firewalls, **VPCs**, or other means to isolate services and limit their exposure to the internet.
 
 # Data Encryption
 - Ensure that sensitive data is encrypted at rest and in transit.
 
-# Network Isolation
-- Use firewalls, VPCs, or other means to isolate services and limit their exposure to the internet.
-
+# Authentication and Authorization
+- Consider how to secure services, JWT (JSON Web Tokens) or OAuth are popular choices.
