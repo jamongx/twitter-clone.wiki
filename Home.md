@@ -11,7 +11,6 @@ There are several considerations to ensure that the system in a microservices ar
 - [Scalability and Performance](scalability-and-performance)
 - [Deployment and Orchestration](deployment-and-orchestration)
 - [Logging and Monitoring](logging-and-monitoring)
-- [Monitoring and Logging](monitoring-logging)
 - [Security](security)
 - [Documentation and Governance](documentation-and-governance)
 - [Documentation](documentation)
