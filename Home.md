@@ -53,6 +53,7 @@ This includes required software, environment variable settings, database configu
 - [Integrate Jenkins with Git](integrate-jenkins-git)
 - [Integrate Jenkins with Maven](integrate-jenkins-maven)
 - [Integrate Jenkins with SonarQube](integrate-jenkins-sonarqube)
+- [Create Jenkins item](create-jenkins-item)
 - [Write Ansible Playbook](write-ansible-playbook)
 - [Write Dockerfile](write-dockerfile)
 - [Write Kubernetes YAML Files](write-kubernetes-yaml-files)
