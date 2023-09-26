@@ -1,3 +1,4 @@
+- OpenProject or Jira as platforms for issue tracking in conjunction with the Scrum development methodology.
 - Workflow during development, testing, and deployment phases
 - Code review processes
 - Version control strategies and branch management rules
