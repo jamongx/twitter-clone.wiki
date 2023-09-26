@@ -11,10 +11,14 @@ There are several considerations to ensure that the system in a microservices ar
 - [Scalability and Performance](scalability-and-performance)
 - [Deployment and Orchestration](deployment-and-orchestration)
 - [Logging and Monitoring](logging-and-monitoring)
+- [Monitoring and Logging](monitoring-logging)
 - [Security](security)
 - [Documentation and Governance](documentation-and-governance)
-- [Identify and resolve bottlenecks](identify-and-resolve-bottlenecks)
+- [Documentation](documentation)
 - [Reliability and Resilience](reliability-and-resilience)
+- [Identify and resolve bottlenecks](identify-and-resolve-bottlenecks)
+
+
 
 
 # System Design
@@ -41,16 +45,13 @@ This includes required software, environment variable settings, database configu
 - [Configure Jenkins Pipeline](config-jenkins-pipeline)
 - [Write a Dockerfile](write-dockerfile)
 - [Trigger Build](trigger-build)
-- [Run Tests](run-tests)
 - [Docker Build](docker-build)
 - [Push to Docker Registry](push-docker-registry)
 - [Write Ansible Playbook](write-ansible-playbook)
 - [Run Ansible Playbook](run-ansible-playbook)
 - [Create Kubernetes YAML Files](kubernetes-yaml-files)
 - [Kubernetes Deployment](kubernetes-deployment)
-- [Monitoring and Logging](monitoring-logging)
-- [Documentation](documentation)
-
+- [Run Tests](run-tests)
 
 # Development Plan
 - Develop the services including database schemas, API endpoints, and class diagrams according to the plan.
