@@ -6,6 +6,7 @@ Describes the main components of the system and how they interact with each othe
 
 # Services
 - [User Service](user-service)
+- [Gateway Service](gateway-serive)
 - [Tweet Service](tweet-service)
 - [Timeline Service](timeline-service)
 - [Notification Service](notification-service)
