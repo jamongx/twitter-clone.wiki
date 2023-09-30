@@ -19,8 +19,10 @@
 # User service
 
 ## User Registration and Authentication
+- 
 
 ## Profile Management
+- 
 
 ## Follow and Unfollow
 - This API will allow the user to follow or unfollow another user.
