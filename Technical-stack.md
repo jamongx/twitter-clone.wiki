@@ -7,7 +7,7 @@
 # Spring boot
 
 
-# Postgresql
+# MySQL or Postgresql
 
 
 # Apache kafka or RabbitMQ
