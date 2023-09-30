@@ -37,15 +37,15 @@ PasswordAuthentication no -> yes
 [root@docker-server ~]# systemctl reload sshd.service
 ```
 
+# /var/run/docker.sock
+```
+[root@dockerhost ~]# chmod 777 /var/run/docker.sock
+```
+
 # Basic docker commands
 ```
 # docker images
 # docker ps -> only running
 # docker ps -a -> all
 # docker --help
-```
-
-# /var/run/docker.sock
-```
-[root@dockerhost ~]# chmod 777 /var/run/docker.sock
 ```
