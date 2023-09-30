@@ -41,5 +41,7 @@ Created symlink from /etc/systemd/system/multi-user.target.wants/jenkins.service
 ```
 
 # Access Web UI on port 8080
-- http://public ip:8080
+```
+http://<the public ip of jenkins instance>:8080
+```
 ![](https://github.com/jamongx/twitter-clone/blob/main/docs/images/Unlock_Jenkins.png)
