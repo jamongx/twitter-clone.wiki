@@ -6,11 +6,7 @@
 - I can also use a service mesh that enables managed, observable, and secure communication between individual services.
 
 ```
-Note:
-[Event-Driven]()
-[REST]()
-[GraphQL]()
-[qRPC]()
+Note: Event-Driven, RESTful, GraphQL, qRPC
 ```
 
 
@@ -34,4 +30,3 @@ Note:
     - Useful for real-time data or notification propagation.
     - Eases integration since all system components can use the same event stream.
 - Use Case: When the User Service publishes an event for a user information change, the Notification Service subscribes to the event to send notifications to the user.
-
