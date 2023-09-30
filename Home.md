@@ -27,6 +27,18 @@ There are several considerations to ensure that the system in a microservices ar
 - [Code Reviews and Feedback](code-reviews-and-feedback)
 - [Version Control Rules](version-control-rules)
 
+# System Design
+High level design and architecture of the system.
+
+- [Requirements](requirement)
+- [Back of the envelope estimation](back-of-the-envelope-estimation)
+- [Technical stack](technical-stack)
+- [High-level design](high-level-design)
+- [Data model design](data-model-design)
+- [API design (External communication)](api-design)
+- [Inter-service communication](inter-service-communication)
+- [Detailed design](detailed-design)
+
 # Build CI/CD pipeline
 Build CI/CD pipeline on AWS, using Ansible, Jenkins, GitHub, Docker, Kubernetes and SonarQube.
 This includes required software, environment variable settings, database configurations, etc.
@@ -46,21 +58,6 @@ This includes required software, environment variable settings, database configu
 - [Write Kubernetes YAML Files](write-kubernetes-yaml-files)
 - [Configure Jenkins Pipeline](config-jenkins-pipeline)
 - [Run Tests](run-tests)
-
-
-# System Design
-High level design and architecture of the system.
-
-- [Requirements](requirement)
-- [Back of the envelope estimation](back-of-the-envelope-estimation)
-- [Technical stack](technical-stack)
-- [High-level design](high-level-design)
-- [Data model design](data-model-design)
-- [API design (External communication)](api-design)
-- [Inter-service communication](inter-service-communication)
-- [Detailed design](detailed-design)
-
-
 
 
 # Development Plan
