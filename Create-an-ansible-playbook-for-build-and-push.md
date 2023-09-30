@@ -1,4 +1,4 @@
-# location
+# Location of ansible playbook
 ```
 [ansadmin@ansible-server docker]$ pwd
 /opt/docker
