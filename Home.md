@@ -44,6 +44,7 @@ Build CI/CD pipeline on AWS, using Ansible, Jenkins, GitHub, Docker, Kubernetes 
 This includes required software, environment variable settings, database configurations, etc.
 
 - [Basic Preparations](basic-preparations)
+- [Create a Linux EC2 Instance](create-a-linux-ec2-instance)
 - [Install Jenkins](install-jenkins)
 - [Install SonarQube](install-sonarqube)
 - [Install Ansible](install-ansible)
