@@ -29,7 +29,7 @@ SonarQube is running (4192)
 [sonar@ip-172-31-30-229 linux-x86-64]$ ./sonar.sh status
 ```
 
-# SonarQube Webpage
+# Access Web UI on port 9000
 ```
 http://<public ip of sonarqube instance>:9000
 admin / admin
