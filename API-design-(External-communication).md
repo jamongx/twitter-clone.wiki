@@ -2,10 +2,6 @@
 - Outlines available API endpoints and how to use them.
 - It should specify the input/output format, error codes, etc., for each endpoint.
 
-
-# Versioning
-- Use API versioning to handle changes without affecting existing clients.
-
 # RESTful API (HTTP/HTTPS Calls)
 
 - Synchronous
@@ -17,6 +13,8 @@
     - Stateless communication allows for easy scaling out.
 - Use Case: When the User Service requests a specific user's timeline from the Timeline Service.
 
+# Versioning
+- Use API versioning to handle changes without affecting existing clients.
 
 # User service
 
