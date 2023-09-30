@@ -96,6 +96,7 @@ This includes required software, environment variable settings, database configu
 - [System Design Interview - An Insider’s Guide](https://www.amazon.ca/System-Design-Interview-insiders-Second/dp/B08CMF2CQF)
 - [Karan Pratap Singh - System Design (2022)](https://www.karanpratapsingh.com/courses/system-design/twitter)
 - [Microservices Logging, A Practical Guide to Logging in Microservices](https://signoz.io/blog/microservices-logging/)
-
-# History
-- [2023-09-19, Jenkins CI/CD Pipeline - SonarQube, Docker, GitHub Webhooks on AWS](history-20230919)
+- [Jenkins CI/CD Pipeline - SonarQube, Docker, GitHub Webhooks on AWS](jenkins-cicd-pipeline-sonarqube-docker-github-webhooks-on-aws)
+- [history](history-20230919)
+- [DevOps Project 1 - CI/CD with Git Jenkins Ansible Kubernetes](https://www.udemy.com/share/1023P43@oXpZmqd_5wS8scWX1gp8ErZAkNTsUIcsjFrO77eyfxghZXSK3gG-ykL96zwcYxla/)
+- [SonarQube Integration with Jenkins](https://youtu.be/wn9wWYAShag?si=7wDA1_Z6yuNcRd3F)
