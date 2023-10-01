@@ -28,7 +28,7 @@ PasswordAuthentication yes -> already enable
 
 [ansadmin@ansible-server ~]$ ssh-copy-id 172.31.25.246 -> docker host internal ip address
 yes
-ansadmin password: 1234
+ansadmin password: xxxx
 
 [ansadmin@ansible-server ~]$ cd .ssh
 
