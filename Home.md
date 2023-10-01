@@ -50,7 +50,7 @@ This includes required software, environment variable settings, database configu
 - [Install Docker](install-docker)
 - [Install Ansible](install-ansible)
 - [Install Kubernetes](install-kubernetes)
-- [Integrate Jenkins with SonarQube](integrate-jenkins-sonarqube)
+- [Integrate Jenkins with SonarQube](integrate-jenkins-with-sonarqube)
 - [Integrate Jenkins with Git](integrate-jenkins-git)
 - [Integrate Jenkins with Maven](integrate-jenkins-maven)
 - [Integrate Docker with Ansible](integrate-docker-with-ansible)
