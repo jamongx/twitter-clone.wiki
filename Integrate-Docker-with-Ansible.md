@@ -58,7 +58,7 @@ total 4
 -rw------- 1 ansadmin ansadmin 405 Sep 22 18:41 authorized_keys
 
 [ansadmin@docker-server root]$ cat authorized_keys
-ssh-rsa AAAAB3NzaC1yc2EAAAADAQABAAABAQCulL70GF7c/setxkXrsuBt4PMxPFe2+aD9frkl3wM6oswuu+fV8nFCytIh0294Z+MHXU4UNHFJwah6bgDg70RblPLAsVmD863aA9x7GOu0FsiLScM1eOrTlKuWLBSTL2z+pfG5l+8a3+8c0vtRTuoGF9piNu8YBPb6yAGJJLQQJWfSBhDKlqcYacXGiYdK2/WAr36azv3d+fFLjnFA48aZ/CkVnck8E882GsOqIso0Qfj/pkpyBfkSjxl1wrl12Og+MlNde41+ub29HJlQsNLogTWrd6GY4pad0sgumDB6KfWLLXCHso9/NUwB9IJUJ04KBlemuwMXwLHQpXi1lyL9 ansadmin@ansible-server
+ssh-rsa xxx...
 ```
 
 # On Ansible Server
