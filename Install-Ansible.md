@@ -106,18 +106,18 @@ ansible 2.9.23
 ```
 [ansadmin@ansible-server docker]$ sudo vim /etc/ansible/hosts
 [dockerserver]
-172.31.38.162
+172.xxx.xxx.xxx -> docker server private ip
 
 [ansible]
-172.31.37.36
+172.xxx.xxx.xxx -> ansible server private ip
 
 [ansadmin@ansible-server docker]$ ansible all -a uptime
 [WARNING]: Invalid characters were found in group names but not replaced, use -vvvv to see details
-172.31.37.36 | UNREACHABLE! => { --> solve this
+172.xxx.xxx.xxx | UNREACHABLE! => { --> solve this
  
  
-[ansadmin@ansible-server docker]$ ssh-copy-id 172.31.37.36 -> ansible-server
- ansadmin@172.31.37.36's password: 1234
+[ansadmin@ansible-server docker]$ ssh-copy-id 172.xxx.xxx.xxx -> ansible-server
+ ansadmin@172.xxx.xxx.xxx's password: 1234
 
 [ansadmin@ansible-server docker]$ ansible all -a uptime
 ```
