@@ -2,7 +2,7 @@
 - Manage Jenkins -> System -> Publish over SSH -> SSH Servers -> Add
 ```
 SSH Server Name: ansible-server
-Hostname: 172.31.37.36 -> private ip address
+Hostname: 172.xxx.xxx.xxx -> ansible server private ip
 Username: ansadmin
 [V] Use password authentication, or use a different key
 [V] Use password authentication, or use a different key
