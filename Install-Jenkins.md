@@ -1,9 +1,5 @@
-# Change host name
-```
-# sudo su - -> root
-# vim /etc/hostname -> jenkins-server
-# hostname jenkins-server
-```
+# Change hostname to `jenkins-server`
+- [How to change Hostname on Amazon Linux Permanently](https://swe75.blogspot.com/2023/10/how-to-change-hostname-on-amazon-linux.html)
 
 # Install Java
 ```
