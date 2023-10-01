@@ -12,5 +12,5 @@ Manage Jenkins -> Credentials -> Stores scoped to Jenkins -> (global) -> Add cre
 Manage Jenkins -> System -> SonarQube servers 
 - [V] Environment variables
 - Name: SonarQube-Server
-- Server URL: http://172.xxx.xxx.xxx:9000/ -> SonarQube private ip
+- Server URL: http://172.xxx.xxx.xxx:9000/ -> sonarqube server private ip
 - Server authentication token: `Token Id registered`
