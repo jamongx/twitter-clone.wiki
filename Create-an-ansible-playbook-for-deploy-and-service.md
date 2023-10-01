@@ -10,10 +10,10 @@
 localhost
 
 [kubernetes]
-172.31.43.192
+172.aaa.bbb.ccc
 
 [ansible]
-172.31.37.36
+172.xxx.xxx.xxx
 ```
 
 
