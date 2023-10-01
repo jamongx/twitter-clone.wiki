@@ -1,9 +1,5 @@
-# Change hostname
-```
-[ec2-user@ip-172-31-37-36 ~]$ sudo su -
-[root@ip-172-31-37-36 ~]# vim /etc/hostname -> ansible-server
-[root@ip-172-31-37-36 ~]# init 6
-```
+# Change hostname to `ansible-server`
+- [How to change Hostname on Amazon Linux Permanently](https://swe75.blogspot.com/2023/10/how-to-change-hostname-on-amazon-linux.html)
 
 
 # Install docker
