@@ -5,6 +5,7 @@
 ```
 [root@k8s-server ~]# useradd ansadmin
 [root@k8s-server ~]# passwd ansadmin
+xxxx
 
 [root@k8s-server ~]# visudo
 # %wheel        ALL=(ALL)       NOPASSWD: ALL
