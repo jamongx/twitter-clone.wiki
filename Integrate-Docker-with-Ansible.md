@@ -27,7 +27,7 @@ PasswordAuthentication yes -> already enable
 
 [root@ansible-server ~]# sudo su - ansadmin
 
-[ansadmin@ansible-server ~]$ ssh-copy-id 172.31.25.246 -> docker host internal ip address
+[ansadmin@ansible-server ~]$ ssh-copy-id 172.xxx.xxx.xxx -> docker server private ip
 yes
 ansadmin password: xxxx
 
@@ -67,10 +67,10 @@ ssh-rsa xxx...
 ```
 [ansadmin@ansible-server ~]$ ansible all -m ping
 
-[WARNING]: Platform linux on host 172.31.25.246 is using the discovered Python interpreter at /usr/bin/python, but future
+[WARNING]: Platform linux on host 172.xxx.xxx.xxx is using the discovered Python interpreter at /usr/bin/python, but future
 installation of another Python interpreter could change this. See
 https://docs.ansible.com/ansible/2.9/reference_appendices/interpreter_discovery.html for more information.
-172.31.25.246 | SUCCESS => {
+172.xxx.xxx.xxx | SUCCESS => {
    "ansible_facts": {
        "discovered_interpreter_python": "/usr/bin/python"
    },
@@ -81,9 +81,9 @@ https://docs.ansible.com/ansible/2.9/reference_appendices/interpreter_discovery.
 
 [ansadmin@ansible-server ~]$ ansible all -m command -a uptime
 
-[WARNING]: Platform linux on host 172.31.25.246 is using the discovered Python interpreter at /usr/bin/python, but future
+[WARNING]: Platform linux on host 172.xxx.xxx.xxx is using the discovered Python interpreter at /usr/bin/python, but future
 installation of another Python interpreter could change this. See
 https://docs.ansible.com/ansible/2.9/reference_appendices/interpreter_discovery.html for more information.
-172.31.25.246 | CHANGED | rc=0 >>
+172.xxx.xxx.xxx | CHANGED | rc=0 >>
 18:47:45 up 17:55,  2 users,  load average: 0.00, 0.00, 0.00
 ```
