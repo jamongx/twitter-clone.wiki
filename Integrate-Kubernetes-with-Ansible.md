@@ -35,17 +35,17 @@ PasswordAuthentication yes
 localhost
 
 [kubernetes]
-172.31.43.192
+172.aaa.bbb.ccc
 
 [ansible]
-172.31.37.36
+172.xxx.xxx.xxx
 
 
-[ansadmin@ansible-server ~]$ ssh-copy-id 172.31.43.192
+[ansadmin@ansible-server ~]$ ssh-copy-id 172.aaa.bbb.ccc -> kubernetes private ip
 yes
 xxxx
 
-[ansadmin@ansible-server ~]$ ssh-copy-id root@172.31.43.192
+[ansadmin@ansible-server ~]$ ssh-copy-id root@172.aaa.bbb.ccc -> kubernetes private ip
 xxxx
 
 [ansadmin@ansible-server docker]$ pwd
