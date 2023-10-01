@@ -1,9 +1,5 @@
-# Change hostname
-```
-[ec2-user@ip-172-31-43-192 ~]$ sudo su - -> root
-[root@ip-172-31-43-192 ~]# vim /etc/hostname -> k8s-server
-[root@ip-172-31-43-192 ~]# hostname k8s-server
-```
+# Change hostname to `k8s-server`
+- [How to change Hostname on Amazon Linux Permanently](https://swe75.blogspot.com/2023/10/how-to-change-hostname-on-amazon-linux.html)
 
 # Install awscli
 ```
