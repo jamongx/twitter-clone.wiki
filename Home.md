@@ -65,29 +65,6 @@ This includes required software, environment variable settings, database configu
 - [Create Jenkins CD Project](create-jenkins-cd-project)
 
 
-# Development Plan
-- Develop the services including database schemas, API endpoints, and class diagrams according to the plan.
-
-
-## Phase 1
-- [Gateway Service](gateway-service)
-- [Service Discovery](service-discovery)
-- [Logging Service](logging-service)
-- [Config Service](config-service)
-- [User Service](user-service)
-
-
-## Phase 2
-- [Tweet Service](tweet-service)
-- [Media Service](media-service)
-- [Timeline Service](timeline-service)
-- [Notification Service](notification-service)
-- [Search Service](search-service)
-- [Message Service](message-service)
-- [Ranking Service](ranking-service)
-- [Analytics Service](analytic-service)
-
-
 # Test Plan
 - [Specifies the testing strategy and individual test cases](test-plan)
 
