@@ -7,6 +7,7 @@
 
 [root@docker-server ~]# adduser ansadmin
 [root@docker-server ~]# passwd ansadmin
+xxxx
 
 [root@docker-server ~]# visudo
 ## Same thing without a password
