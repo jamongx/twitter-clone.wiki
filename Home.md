@@ -2,43 +2,6 @@
 Personal project, Twitter clone that is based on a microservices architecture
 
 
-# Considerations
-There are several considerations to ensure that the system in a microservices architecture is robust, scalable, and maintainable.
-
-- [Design and Decoupling](design-and-decoupling)
-- [Data Management](data-management)
-- [Communication](communications)
-- [Scalability and Performance](scalability-and-performance)
-- [Deployment and Orchestration](deployment-and-orchestration)
-- [Logging and Monitoring](logging-and-monitoring)
-- [Security](security)
-- [Reliability and Resilience](reliability-and-resilience)
-- [Identify and resolve bottlenecks](identify-and-resolve-bottlenecks)
-
-# Development Guidelines
-- [Tools and Environment](tools-and-environment)
-- [Development Process](development-process)
-- [Java Code Style Guide](java-code-style-guide)
-- [Coding principles for security](coding-principles-for-security)
-- [Logging Style](logging-style)
-- [Testing Methodologies](testing-methodologies)
-- [Documentation](documentation)
-- [Performance and Optimization](performance-and-optimization)
-- [Code Reviews and Feedback](code-reviews-and-feedback)
-- [Version Control Rules](version-control-rules)
-
-# System Design
-High level design and architecture of the system.
-
-- [Requirements](requirement)
-- [Back of the envelope estimation](back-of-the-envelope-estimation)
-- [Technical stack](technical-stack)
-- [High-level design](high-level-design)
-- [Data model design](data-model-design)
-- [API design (External communication)](api-design)
-- [Inter-service communication](inter-service-communication)
-- [Detailed design](detailed-design)
-
 # Build CI/CD pipeline
 Build CI/CD pipeline on AWS, using Ansible, Jenkins, GitHub, Docker, Kubernetes and SonarQube.
 This includes required software, environment variable settings, database configurations, etc.
@@ -63,6 +26,46 @@ This includes required software, environment variable settings, database configu
 - [Create an ansible playbook for deploy and service](create-an-ansible-playbook-for-deploy-and-service)
 - [Create Jenkins CI Project](create-jenkins-ci-project)
 - [Create Jenkins CD Project](create-jenkins-cd-project)
+
+
+# System Design
+High level design and architecture of the system.
+
+- [Requirements](requirement)
+- [Back of the envelope estimation](back-of-the-envelope-estimation)
+- [Technical stack](technical-stack)
+- [High-level design](high-level-design)
+- [Data model design](data-model-design)
+- [API design (External communication)](api-design)
+- [Inter-service communication](inter-service-communication)
+- [Detailed design](detailed-design)
+
+
+# Considerations
+There are several considerations to ensure that the system in a microservices architecture is robust, scalable, and maintainable.
+
+- [Design and Decoupling](design-and-decoupling)
+- [Data Management](data-management)
+- [Communication](communications)
+- [Scalability and Performance](scalability-and-performance)
+- [Deployment and Orchestration](deployment-and-orchestration)
+- [Logging and Monitoring](logging-and-monitoring)
+- [Security](security)
+- [Reliability and Resilience](reliability-and-resilience)
+- [Identify and resolve bottlenecks](identify-and-resolve-bottlenecks)
+
+
+# Development Guidelines
+- [Tools and Environment](tools-and-environment)
+- [Development Process](development-process)
+- [Java Code Style Guide](java-code-style-guide)
+- [Coding principles for security](coding-principles-for-security)
+- [Logging Style](logging-style)
+- [Testing Methodologies](testing-methodologies)
+- [Documentation](documentation)
+- [Performance and Optimization](performance-and-optimization)
+- [Code Reviews and Feedback](code-reviews-and-feedback)
+- [Version Control Rules](version-control-rules)
 
 
 # Test Plan
