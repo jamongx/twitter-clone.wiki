@@ -21,3 +21,4 @@ This includes required software, environment variable settings, database configu
 - [Create an ansible playbook for deploy and service](create-an-ansible-playbook-for-deploy-and-service)
 - [Create Jenkins CI Project](create-jenkins-ci-project)
 - [Create Jenkins CD Project](create-jenkins-cd-project)
+- [Clean up Kubernetes setup](clean-up-kubernetes-setup)
