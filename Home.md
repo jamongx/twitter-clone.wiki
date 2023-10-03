@@ -40,6 +40,13 @@ High level design and architecture of the system.
 - [Inter-service communication](inter-service-communication)
 - [Detailed design](detailed-design)
 
+# Testing Strategy
+- [Unit Testing](unit-testing)
+- [Integration Testing](integration-testing)
+- [Performance Testing](performance-testing)
+- [Specifies the testing strategy and individual test cases](test-plan)
+
+
 
 # Considerations
 There are several considerations to ensure that the system in a microservices architecture is robust, scalable, and maintainable.
@@ -66,10 +73,6 @@ There are several considerations to ensure that the system in a microservices ar
 - [Performance and Optimization](performance-and-optimization)
 - [Code Reviews and Feedback](code-reviews-and-feedback)
 - [Version Control Rules](version-control-rules)
-
-
-# Test Plan
-- [Specifies the testing strategy and individual test cases](test-plan)
 
 
 # References
