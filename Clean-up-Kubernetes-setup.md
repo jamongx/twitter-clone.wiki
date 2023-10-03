@@ -10,8 +10,8 @@ pod/jamongx-user-service-544d74d6fb-g6gr2   1/1     Running   0          20h
 pod/jamongx-user-service-544d74d6fb-h6mkj   1/1     Running   0          20h
 
 NAME                      TYPE           CLUSTER-IP      EXTERNAL-IP                                                               PORT(S)          AGE
-service/jamongx-service   LoadBalancer   10.100.135.37   a7977bb55b0e34edaaad494218c4e4fb-1272622718.us-east-2.elb.amazonaws.com   8080:31119/TCP   4d21h
-service/kubernetes        ClusterIP      10.100.0.1      <none>                                                                    443/TCP          5d11h
+service/jamongx-service   LoadBalancer   xxx.100.xxx.37  xxx.us-east-2.elb.amazonaws.com                                           xxxx:xxxx/TCP    4d21h
+service/kubernetes        ClusterIP      xxx.100.xxx.1   <none>                                                                    xxx/TCP          5d11h
 
 NAME                                   READY   UP-TO-DATE   AVAILABLE   AGE
 deployment.apps/jamongx-user-service   3/3     3            3           4d21h
@@ -29,8 +29,8 @@ deployment.apps "jamongx-user-service" deleted
 
 [root@k8s-server ~]# kubectl get all
 NAME                      TYPE           CLUSTER-IP      EXTERNAL-IP                                                               PORT(S)          AGE
-service/jamongx-service   LoadBalancer   10.100.135.37   a7977bb55b0e34edaaad494218c4e4fb-1272622718.us-east-2.elb.amazonaws.com   8080:31119/TCP   4d21h
-service/kubernetes        ClusterIP      10.100.0.1      <none>
+service/jamongx-service   LoadBalancer   xxx.100.xxx.37  xxx.us-east-2.elb.amazonaws.com                                           xxxx:xxxx/TCP    4d21h
+service/kubernetes        ClusterIP      xxx.100.xxx.1                                                                             <none>
 ```
 
 - Delete Service
@@ -39,16 +39,16 @@ service/kubernetes        ClusterIP      10.100.0.1      <none>
 service "jamongx-service" deleted
 
 [root@k8s-server ~]# kubectl get all
-NAME                 TYPE        CLUSTER-IP   EXTERNAL-IP   PORT(S)   AGE
-service/kubernetes   ClusterIP   10.100.0.1   <none>        443/TCP   5d11h
+NAME                 TYPE        CLUSTER-IP      EXTERNAL-IP   PORT(S)   AGE
+service/kubernetes   ClusterIP   xxx.100.xxx.1   <none>        443/TCP   5d11h
 ```
 
 - Delete Cluster
 ```
 [root@k8s-server ~]# kubectl get nodes
 NAME                                           STATUS   ROLES    AGE   VERSION
-ip-192-168-1-80.us-east-2.compute.internal     Ready    <none>   20h   v1.25.13-eks-43840fb
-ip-192-168-84-237.us-east-2.compute.internal   Ready    <none>   20h   v1.25.13-eks-43840fb
+ip-xxx-168-xxx-180.us-east-2.compute.internal   Ready    <none>   20h   v1.25.13-eks-43840fb
+ip-xxx-168-xxx-237.us-east-2.compute.internal   Ready    <none>   20h   v1.25.13-eks-43840fb
 
 [root@k8s-server ~]# eksctl delete cluster jamongx --region us-east-2
 ```
