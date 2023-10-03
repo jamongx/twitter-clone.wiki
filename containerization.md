@@ -1,0 +1,1 @@
+- Details regarding containerization strategy, Docker.
