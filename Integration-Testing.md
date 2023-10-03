@@ -1,0 +1,1 @@
+- Description of the approach for integration testing.
