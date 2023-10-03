@@ -1,2 +1,0 @@
-- Test the APIs using Postman, curl, etc.
-- Check logs both locally and in the cluster
