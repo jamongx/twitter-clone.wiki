@@ -20,12 +20,9 @@ High level design and architecture of the system.
 - [Performance Testing](performance-testing)
 
 # Deployment Strategy
-
-## Containerization
-- Details regarding containerization strategy, Docker.
-
-## Cloud/Hosting
-- Information regarding the hosting environment, AWS
+- [Cloud](cloud)
+- [Containerization](containerization)
+- [Orchestration](orchestration)
 
 ## Build CI/CD pipeline
 Build CI/CD pipeline on AWS, using Ansible, Jenkins, GitHub, Docker, Kubernetes and SonarQube.
@@ -64,7 +61,6 @@ There are several considerations to ensure that the system in a microservices ar
 - [Data Management](data-management)
 - [Communication](communications)
 - [Scalability and Performance](scalability-and-performance)
-- [Deployment and Orchestration](deployment-and-orchestration)
 - [Logging and Monitoring](logging-and-monitoring)
 - [Security](security)
 - [Reliability and Resilience](reliability-and-resilience)
