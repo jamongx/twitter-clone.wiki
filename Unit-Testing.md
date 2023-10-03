@@ -1,1 +1,3 @@
+- Test the APIs using Postman, curl, etc.
+- Check logs both locally and in the cluster
 - Description of the approach for unit testing, including the frameworks used (e.g., JUnit, Mockito).
