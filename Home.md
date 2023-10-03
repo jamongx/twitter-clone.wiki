@@ -2,7 +2,32 @@
 Personal project, Twitter clone that is based on a microservices architecture
 
 
-# Build CI/CD pipeline
+# System Design
+High level design and architecture of the system.
+
+- [Requirements](requirement)
+- [Back of the envelope estimation](back-of-the-envelope-estimation)
+- [Technical stack](technical-stack)
+- [High-level design](high-level-design)
+- [Data model design](data-model-design)
+- [API design (External communication)](api-design)
+- [Inter-service communication](inter-service-communication)
+- [Detailed design](detailed-design)
+
+# Testing Strategy
+- [Unit Testing](unit-testing)
+- [Integration Testing](integration-testing)
+- [Performance Testing](performance-testing)
+
+# Deployment Strategy
+
+## Containerization
+- Details regarding containerization strategy, Docker.
+
+## Cloud/Hosting
+- Information regarding the hosting environment, AWS
+
+## Build CI/CD pipeline
 Build CI/CD pipeline on AWS, using Ansible, Jenkins, GitHub, Docker, Kubernetes and SonarQube.
 This includes required software, environment variable settings, database configurations, etc.
 
@@ -27,24 +52,9 @@ This includes required software, environment variable settings, database configu
 - [Create Jenkins CI Project](create-jenkins-ci-project)
 - [Create Jenkins CD Project](create-jenkins-cd-project)
 
-
-# System Design
-High level design and architecture of the system.
-
-- [Requirements](requirement)
-- [Back of the envelope estimation](back-of-the-envelope-estimation)
-- [Technical stack](technical-stack)
-- [High-level design](high-level-design)
-- [Data model design](data-model-design)
-- [API design (External communication)](api-design)
-- [Inter-service communication](inter-service-communication)
-- [Detailed design](detailed-design)
-
-# Testing Strategy
-- [Unit Testing](unit-testing)
-- [Integration Testing](integration-testing)
-- [Performance Testing](performance-testing)
-
+# Monitoring and Logging
+- [Monitoring](monitoring)
+- [Logging](logging)
 
 
 # Considerations
