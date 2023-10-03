@@ -37,7 +37,7 @@ There are several considerations to ensure that the system in a microservices ar
 - [Design and Decoupling](design-and-decoupling)
 - [Data Management](data-management)
 - [Communication](communications)
-- [Performance and Scalability](scalability-and-performance)
+- [Performance and Scalability](performance-and-scalability)
 - [Security](security)
 - [Reliability and Resilience](reliability-and-resilience)
 - [Identify and resolve bottlenecks](identify-and-resolve-bottlenecks)
