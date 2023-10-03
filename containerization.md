@@ -1,1 +1,2 @@
+- Use container platforms like Docker for packaging services and their dependencies.
 - Details regarding containerization strategy, Docker.
