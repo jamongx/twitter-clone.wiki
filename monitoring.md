@@ -1,1 +1,0 @@
-- Details on monitoring tools and strategies, e.g., Prometheus, Grafana.
