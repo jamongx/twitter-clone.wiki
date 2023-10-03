@@ -1,0 +1,1 @@
+- Logging framework (e.g., SLF4J, Logback) and log aggregation tools, if any (e.g., ELK stack).
