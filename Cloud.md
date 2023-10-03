@@ -1,0 +1,1 @@
+- Information regarding the hosting environment, AWS
