@@ -1,0 +1,23 @@
+Build CI/CD pipeline on AWS, using Ansible, Jenkins, GitHub, Docker, Kubernetes and SonarQube.
+This includes required software, environment variable settings, database configurations, etc.
+
+- [Basic Preparations](basic-preparations)
+- [Create a Linux EC2 Instance](create-a-linux-ec2-instance)
+- [Install Jenkins](install-jenkins)
+- [Install SonarQube](install-sonarqube)
+- [Install Docker](install-docker)
+- [Install Ansible](install-ansible)
+- [Install Kubernetes](install-kubernetes)
+- [Integrate Jenkins with SonarQube](integrate-jenkins-with-sonarqube)
+- [Integrate Jenkins with Git](integrate-jenkins-git)
+- [Integrate Jenkins with Maven](integrate-jenkins-maven)
+- [Integrate Docker with Ansible](integrate-docker-with-ansible)
+- [Integrate Ansible with Jenkins](integrate-ansible-with-jenkins)
+- [Create Cluster and Nodes on AWS](create-cluster-and-nodes-on-aws)
+- [Create Dockerfile for a sample spring boot project](create-dockerfile-for-a-sample-spring-boot-project)
+- [Create an ansible playbook for build and push](create-an-ansible-playbook-for-build-and-push)
+- [Integrate Kubernetes with Ansible](integrate-kubernetes-with-ansible)
+- [Create manifesto files for kubernetes](create-manifesto-files-for-kubernetes)
+- [Create an ansible playbook for deploy and service](create-an-ansible-playbook-for-deploy-and-service)
+- [Create Jenkins CI Project](create-jenkins-ci-project)
+- [Create Jenkins CD Project](create-jenkins-cd-project)
