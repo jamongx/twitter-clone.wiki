@@ -1,0 +1,1 @@
+- Use an orchestrator like Kubernetes to manage containers, handle scaling, and ensure high availability.
