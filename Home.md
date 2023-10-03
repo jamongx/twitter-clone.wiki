@@ -44,7 +44,6 @@ High level design and architecture of the system.
 - [Unit Testing](unit-testing)
 - [Integration Testing](integration-testing)
 - [Performance Testing](performance-testing)
-- [Specifies the testing strategy and individual test cases](test-plan)
 
 
 
