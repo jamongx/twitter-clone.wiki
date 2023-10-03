@@ -23,7 +23,7 @@ High level design and architecture of the system.
 - [Cloud](cloud)
 - [Containerization](containerization)
 - [Orchestration](orchestration)
-- [Build CI/CD pipeline](build-CICD-pipeline)
+- [Build CI/CD pipeline](build-CI-CD-pipeline)
 
 
 # Monitoring and Logging
