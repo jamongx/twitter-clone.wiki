@@ -1,3 +1,5 @@
+![](https://github.com/jamongx/twitter-clone/blob/main/docs/images/CICD_pipeline.jpg)
+
 Build CI/CD pipeline on AWS, using Ansible, Jenkins, GitHub, Docker, Kubernetes and SonarQube.
 This includes required software, environment variable settings, database configurations, etc.
 
