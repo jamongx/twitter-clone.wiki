@@ -1,4 +1,5 @@
 - [Database Table Name, RESTful API Endpoint, and Entity Class Name](database-table-name-restful-api-endpoint-and-entity-class-name)
+- [Spring Boot application package structure](spring-boot-application-package-structure)
 - [Java Code Style Guide](java-code-style-guide)
 - [Coding principles for security](coding-principles-for-security)
 - [Logging Style](logging-style)
