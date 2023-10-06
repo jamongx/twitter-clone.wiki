@@ -1,4 +1,4 @@
-- [Database Table Name, RESTful API Endpoint, and Entity Class Name](naming-rules)
+- [Database Table Name, RESTful API Endpoint, and Entity Class Name](database-table-name-restful-api-endpoint-and-entity-class-name)
 - [Java Code Style Guide](java-code-style-guide)
 - [Coding principles for security](coding-principles-for-security)
 - [Logging Style](logging-style)
