@@ -47,8 +47,6 @@ There are several considerations to ensure that the system in a microservices ar
 - [Tools and Environment](tools-and-environment)
 - [Development Process](development-process)
 - [Coding Convention](coding-convention)
-- [Coding principles for security](coding-principles-for-security)
-- [Logging Style](logging-style)
 - [Testing Methodologies](testing-methodologies)
 - [Documentation](documentation)
 - [Performance and Optimization](performance-and-optimization)
