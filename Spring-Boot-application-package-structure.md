@@ -29,10 +29,14 @@ To include this structure in your Coding Convention document:
 com.example.myproject: This should contain the main class (MyApplication.java) of the application.
 ```
 
-- Domain Package:
+- Model Package:
 ```
-domain.model: Contains the core domain models of the application.
-domain.repository: Contains the Repository interfaces related to the domain models.
+Contains the core domain models of the application.
+```
+
+- Repository Package:
+```
+Contains the Repository interfaces related to the domain models.
 ```
 
 - Service Package:
