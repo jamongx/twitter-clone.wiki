@@ -1,11 +1,10 @@
 ```
 com.example.myproject
 |-- MyApplication.java
-|-- domain
-|   |-- model
-|   |   |-- User.java
-|   |-- repository
-|   |   |-- UserRepository.java
+|-- model
+|   |-- User.java
+|-- repository
+|   |-- UserRepository.java
 |-- service
 |   |-- UserService.java
 |-- controller
