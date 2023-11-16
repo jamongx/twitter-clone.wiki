@@ -61,3 +61,4 @@ There are several considerations to ensure that the system in a microservices ar
 - [Jenkins CI/CD Pipeline - SonarQube, Docker, GitHub Webhooks on AWS](jenkins-cicd-pipeline-sonarqube-docker-github-webhooks-on-aws)
 - [DevOps Project 1 - CI/CD with Git Jenkins Ansible Kubernetes](https://www.udemy.com/share/1023P43@oXpZmqd_5wS8scWX1gp8ErZAkNTsUIcsjFrO77eyfxghZXSK3gG-ykL96zwcYxla/)
 - [SonarQube Integration with Jenkins](https://youtu.be/wn9wWYAShag?si=7wDA1_Z6yuNcRd3F)
+- [Building Web APIs with gRPC - The Complete Guide](https://www.udemy.com/course/building-web-apis-with-grpc-the-complete-guide/)
