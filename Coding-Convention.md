@@ -1,4 +1,5 @@
 - [Database Table Name, RESTful API Endpoint, and Entity Class Name](Database-Table-Name,-RESTful-API-Endpoint,-and-Entity-Class-Name)
+- [Entity Class and Database Column Naming Conventions](entity-class-and-database-column-naming-conventions)
 - [Spring Boot application package structure](spring-boot-application-package-structure)
 - [Java Code Style Guide](java-code-style-guide)
 - [Coding principles for security](coding-principles-for-security)
