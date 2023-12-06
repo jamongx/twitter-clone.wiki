@@ -62,3 +62,5 @@ There are several considerations to ensure that the system in a microservices ar
 - [DevOps Project 1 - CI/CD with Git Jenkins Ansible Kubernetes](https://www.udemy.com/share/1023P43@oXpZmqd_5wS8scWX1gp8ErZAkNTsUIcsjFrO77eyfxghZXSK3gG-ykL96zwcYxla/)
 - [SonarQube Integration with Jenkins](https://youtu.be/wn9wWYAShag?si=7wDA1_Z6yuNcRd3F)
 - [Building Web APIs with gRPC - The Complete Guide](https://www.udemy.com/course/building-web-apis-with-grpc-the-complete-guide/)
+- [Testing Spring Boot App with JUnit, Mockito & Testcontainers](https://www.udemy.com/course/testing-spring-boot-application-with-junit-and-mockito/)
+- [Full-Stack Java Development with Spring Boot 3 & React](https://www.udemy.com/course/full-stack-java-development-with-spring-boot-react/)
