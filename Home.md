@@ -17,7 +17,7 @@ High level design and architecture of the system.
 # Testing methodologies
 - [Unit Testing](unit-testing)
 - [Integration Testing](integration-testing)
-- [BDD (Behavior-Driven Development)](BDD (Behavior‐Driven Development))
+- [BDD (Behavior-Driven Development)](Behavior-Driven-Development)
 
 # Deployment Strategy
 - [Cloud](cloud)
