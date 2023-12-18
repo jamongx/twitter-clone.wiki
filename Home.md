@@ -14,10 +14,10 @@ High level design and architecture of the system.
 - [Inter-service communication](inter-service-communication)
 - [Detailed design](detailed-design)
 
-# Testing Strategy
+# Testing methodologies
 - [Unit Testing](unit-testing)
 - [Integration Testing](integration-testing)
-- [Performance Testing](performance-testing)
+- [BDD (Behavior-Driven Development)](BDD-(Behavior-Driven-Development))
 
 # Deployment Strategy
 - [Cloud](cloud)
@@ -47,7 +47,6 @@ There are several considerations to ensure that the system in a microservices ar
 - [Tools and Environment](tools-and-environment)
 - [Development Process](development-process)
 - [Coding Convention](coding-convention)
-- [Testing Methodologies](testing-methodologies)
 - [Testing Convention](testing-convention)
 - [Documentation](documentation)
 - [Performance and Optimization](performance-and-optimization)
