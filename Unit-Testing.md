@@ -14,7 +14,7 @@
 
 # Controller Layer
 
-## Spring Boot Test Framework
+## Spring Boot Test
 ### @WebMvcTest:
 - This annotation is specialized for testing Spring MVC controllers. It only loads beans related to the controller layer.
 - When using this annotation, beans of other layers such as Service, Repository, etc., are not loaded. Therefore, these beans must be included in the test using mock objects.
@@ -31,12 +31,15 @@
 - It provides the necessary settings for testing Spring MVC controllers using MockMvc, especially disabling the automatic addition of filters, such as Spring Security filters, through the addFilters = false option.
 - If Spring Security filters are active, authentication and authorization verification logic can affect the test.
 
+
+## Spring Security
+
 ### @WithMockUser(username = "user1", roles = {"USER"}):
 - This annotation is used with Spring Security to set up a mock user's security context during testing.
 - It is used to mimic a real security environment in tests where an authenticated user is required.
 
 
-## JUnit 5 (JUnit Jupiter)
+## JUnit
 
 ### @BeforeEach:
 - In a JUnit test class, a method annotated with @BeforeEach automatically executes before each test method is run.
@@ -46,17 +49,25 @@
 - These methods are automatically called by the test runner and each constitutes an independent test case.
 
 # Service Layer
-## JUnit 5 (JUnit Jupiter)
+
+## JUnit
+
 ### @ExtendWith(MockitoExtension.class):
 - Integrates the Mockito framework into the test class, facilitating the creation of mock objects and auto-wiring with Mockito.
 - @ExtendWith is one of the methods to integrate custom extensions into the test lifecycle.
 
-## Mockito Framework
+
+## Mockito
+
 ### @Mock:
 - Creates an instance of the specified class as a mock object. This mock object does not contain actual logic but instead performs actions defined during the test.
+
 ### @InjectMocks:
 - An instance of a class annotated with @InjectMocks automatically receives the necessary dependencies during the test.
 - These dependencies can be mock or spy objects created using Mockito.
+
+
+## JUnit
 
 ### @BeforeEach
 - Same as above
@@ -67,11 +78,14 @@
 
 # Repository Layer
 
-## Spring Boot Test Framework
+## Spring Boot Test
 
 ### @DataJpaTest:
 - This annotation is primarily used for testing JPA-related components.
 - By default, @DataJpaTest uses an embedded database (e.g., H2) for testing purposes, but you can configure the test environment to use a real database like PostgreSQL.
+
+
+## JUnit
 
 ### @BeforeEach
 - Same as above
