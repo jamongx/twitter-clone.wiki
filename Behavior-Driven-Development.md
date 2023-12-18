@@ -1,4 +1,5 @@
 # Focus:
+- Behavioral-Driven Development (BDD) is a testing approach derived from the Test-Driven Development (TDD) methodology. 
 - BDD is designed to allow not only developers but also non-developers (such as business analysts and product owners) to participate.
 - This methodology focuses on the behavior of software, i.e., user requirements or system responses.
 
