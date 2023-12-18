@@ -1,3 +1,0 @@
-- Criteria and methods for unit tests, integration tests, and system tests
-- Requirements and methods for writing automated tests
-- Required levels of test coverage
