@@ -25,6 +25,14 @@
 - This annotation is used to add mock implementations of beans to the Spring application context.
 - It can be used without specifying a class, in which case it will mock the return type of the annotated field or method.
 
+## Spring Test
+
+### @Sql("/data.sql")
+- This annotation is used for executing SQL scripts against a database.
+- It's often used in tests to set up a database state before running a test.
+- The provided path ("/data.sql") is where the SQL script is located.
+
+
 ## Spring Security Test
 
 ### @WithMockUser("Tester")
